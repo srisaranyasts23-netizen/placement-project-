@@ -1,0 +1,21 @@
+.expense-form {
+  display: flex;
+  gap: 10px;
+  margin: 20px;
+}
+
+.expense-form input,
+.expense-form select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.expense-form button {
+  padding: 8px 12px;
+  background: #4cafef;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}

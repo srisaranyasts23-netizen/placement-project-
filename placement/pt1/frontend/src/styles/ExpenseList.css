@@ -1,0 +1,49 @@
+.expense-list {
+  margin: 20px;
+  overflow-x: auto;
+}
+
+.expense-list table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.expense-list th,
+.expense-list td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+.expense-list th {
+  background-color: #4cafef;
+  color: white;
+}
+
+.expense-list tr.paid {
+  background-color: #f28b82; /* red-ish for paid */
+  color: white;
+}
+
+.expense-list tr.received {
+  background-color: #81c995; /* green-ish for received */
+  color: white;
+}
+
+.expense-list button {
+  margin-left: 5px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.expense-list button:first-child {
+  background: #ffc107; /* edit button */
+  color: white;
+}
+
+.expense-list button:last-child {
+  background: #f44336; /* delete button */
+  color: white;
+}

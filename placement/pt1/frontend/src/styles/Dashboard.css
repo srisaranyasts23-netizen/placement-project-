@@ -1,0 +1,92 @@
+.stats-row {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin: 20px auto;
+  max-width: 800px;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  flex: 1;
+  min-width: 180px;
+  padding: 14px 18px;
+  border-radius: 10px;
+  color: white;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card h4 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.stat-card p {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.stat-card small {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+/* Colors */
+.received {
+  background: linear-gradient(135deg, #4caf50, #81c784);
+}
+.paid {
+  background: linear-gradient(135deg, #f44336, #e57373);
+}
+.profit {
+  background: linear-gradient(135deg, #388e3c, #66bb6a);
+}
+.loss {
+  background: linear-gradient(135deg, #d32f2f, #ef5350);
+}
+
+/* Modal styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: #ffffff;
+  width: 90%;
+  max-width: 420px;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.modal h3 {
+  margin: 0 0 10px;
+}
+
+.modal p {
+  margin: 0 0 16px;
+}
+
+.modal button {
+  padding: 8px 14px;
+  background: #f44336;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.modal button:hover {
+  background: #d32f2f;
+}

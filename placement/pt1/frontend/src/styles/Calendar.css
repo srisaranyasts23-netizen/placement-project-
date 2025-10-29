@@ -1,0 +1,54 @@
+.calendar-container {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 10px;
+}
+
+.calendar-title {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+}
+
+.calendar-day {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  min-height: 100px;
+  background-color: #e6ffe6;
+  transition: transform 0.2s;
+}
+
+.calendar-day:hover {
+  transform: translateY(-3px);
+}
+
+.deficit {
+  background-color: #ffe5e5;
+}
+
+.surplus {
+  background-color: #e6ffe6;
+}
+
+.calendar-metrics {
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.red-text {
+  color: red;
+  font-weight: 600;
+}
+
+.green-text {
+  color: green;
+  font-weight: 600;
+}
